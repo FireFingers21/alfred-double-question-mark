@@ -1,0 +1,297 @@
+{
+    "alfred.workflow.trigger.hotkey": {
+        "name": "Hotkey",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.remote": {
+        "name": "Remote",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.snippet": {
+        "name": "Snippet",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.external": {
+        "name": "External",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.action": {
+        "name": "File Action",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.universalaction": {
+        "name": "Universal Action",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.contact": {
+        "name": "Contact Action",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.trigger.fallback": {
+        "name": "Fallback Search",
+        "category": "Triggers",
+        "category_rank": 0
+    },
+    "alfred.workflow.input.keyword": {
+        "name": "Keyword",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.input.filefilter": {
+        "name": "File Filter",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.input.runningappsfilter": {
+        "name": "Running Apps Filter",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.input.dictionaryfilter": {
+        "name": "Dictionary Lookup",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.input.listfilter": {
+        "name": "List Filter",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.input.scriptfilter": {
+        "name": "Script Filter",
+        "category": "Inputs",
+        "category_rank": 1
+    },
+    "alfred.workflow.action.openfile": {
+        "name": "Open File",
+        "category": "Actions",
+        "category_rank": 1
+    },
+    "alfred.workflow.action.launchfiles": {
+        "name": "Launch Apps / Files",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.revealfile": {
+        "name": "Reveal File in Finder",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.browseinterminal": {
+        "name": "Browse in Terminal",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.browseinalfred": {
+        "name": "Browse in Alfred",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.actioninalfred": {
+        "name": "Action in Alfred",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.buffer": {
+        "name": "File Buffer",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.systemwebsearch": {
+        "name": "Default Web Search",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.openurl": {
+        "name": "Open URL",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.script": {
+        "name": "Run Script",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.applescript": {
+        "name": "Run NSAppleScript",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.action.terminalcommand": {
+        "name": "Terminal Command",
+        "category": "Actions",
+        "category_rank": 2
+    },
+    "alfred.workflow.automation.task": {
+        "name": "Automation Task",
+        "category": "Automations",
+        "category_rank": 3
+    },
+    "alfred.workflow.automation.runshortcut": {
+        "name": "Run Shortcut",
+        "category": "Automations",
+        "category_rank": 3
+    },
+    "alfred.workflow.action.systemcommand": {
+        "name": "System Command",
+        "category": "Automations",
+        "category_rank": 3
+    },
+    "alfred.workflow.action.itunescommand": {
+        "name": "Music Command",
+        "category": "Automations",
+        "category_rank": 3
+    },
+    "alfred.workflow.userinterface.grid": {
+        "name": "Grid View",
+        "category": "User Interface",
+        "category_rank": 4
+    },
+    "alfred.workflow.userinterface.image": {
+        "name": "Image View",
+        "category": "User Interface",
+        "category_rank": 4
+    },
+    "alfred.workflow.userinterface.text": {
+        "name": "Text View",
+        "category": "User Interface",
+        "category_rank": 4
+    },
+    "alfred.workflow.userinterface.pdf": {
+        "name": "PDF View",
+        "category": "User Interface",
+        "category_rank": 4
+    },
+    "alfred.workflow.utility.argument": {
+        "name": "Arg and Vars",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.split": {
+        "name": "Split Arg",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.joinargs": {
+        "name": "Join Args",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.junction": {
+        "name": "Junction",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.conditional": {
+        "name": "Conditional",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.dialog": {
+        "name": "Dialog Conditional",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.file": {
+        "name": "File Conditional",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.filter": {
+        "name": "Filter",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.delay": {
+        "name": "Delay",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.transform": {
+        "name": "Transform",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.replace": {
+        "name": "Replace",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.expression": {
+        "name": "Expression",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.random": {
+        "name": "Random",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.hidealfred": {
+        "name": "Hide Alfred",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.showalfred": {
+        "name": "Show Alfred",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.json": {
+        "name": "JSON Config",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.debug": {
+        "name": "Debug",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.output.notification": {
+        "name": "Post Notification",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.largetype": {
+        "name": "Large Type",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.clipboard": {
+        "name": "Copy to Clipboard",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.writefile": {
+        "name": "Write Text File",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.playsound": {
+        "name": "Play Sound",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.speak": {
+        "name": "Speak",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.dispatchkeycombo": {
+        "name": "Dispatch Key Combo",
+        "category": "Outputs",
+        "category_rank": 6
+    },
+    "alfred.workflow.output.callexternaltrigger": {
+        "name": "Call External Trigger",
+        "category": "Outputs",
+        "category_rank": 6
+    }
+}
