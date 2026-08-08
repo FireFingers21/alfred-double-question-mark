@@ -38,7 +38,7 @@ jq -cs \
     (.value.name) as $workflow_name |
     (.value.description) as $workflow_description |
     (.value.uidata[$workflow_objects.uid].note) as $object_note |
-    (.value.userconfigurationconfig | INDEX(.variable)) as $userconfig |
+    (.value.userconfigurationconfig // [] | INDEX(.variable)) as $userconfig |
     ([$workflow_objects | select(.type | startswith("alfred.workflow.input")).config | select(.keyword).keyword | gsub("\\{var:(?<name>[^}]+)\\}"; .name as $name | $workflow_prefs[$name] // $userconfig[$name].config.default // "{var:\($name)}")]) as $workflow_keywords |
     ($workflow_objects.type | $objectDict[0][.] // {}) as $workflow_object_meta |
     ($workflow_object_meta.name // $workflow_objects.type) as $object_name |
