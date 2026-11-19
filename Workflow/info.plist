@@ -4,8 +4,6 @@
 <dict>
 	<key>bundleid</key>
 	<string>com.firefingers21.doublequestionmark</string>
-	<key>category</key>
-	<string>Shared</string>
 	<key>connections</key>
 	<dict>
 		<key>D6B5F0CD-49D6-400C-AE1B-77BAC2DE3D57</key>

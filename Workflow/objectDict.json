@@ -59,6 +59,11 @@
         "category": "Inputs",
         "category_rank": 1
     },
+    "alfred.workflow.input.contactfilter": {
+        "name": "Contact Filter",
+        "category": "Inputs",
+        "category_rank": 1
+    },
     "alfred.workflow.input.listfilter": {
         "name": "List Filter",
         "category": "Inputs",
@@ -148,6 +153,11 @@
         "name": "Music Command",
         "category": "Automations",
         "category_rank": 3
+    },
+    "alfred.workflow.userinterface.alfredui": {
+        "name": "Alfred UI",
+        "category": "User Interface",
+        "category_rank": 4
     },
     "alfred.workflow.userinterface.grid": {
         "name": "Grid View",
@@ -241,6 +251,11 @@
     },
     "alfred.workflow.utility.showalfred": {
         "name": "Show Alfred",
+        "category": "Utilities",
+        "category_rank": 5
+    },
+    "alfred.workflow.utility.contact": {
+        "name": "Contact",
         "category": "Utilities",
         "category_rank": 5
     },
