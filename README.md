@@ -2,6 +2,8 @@
 
 Extensively search all workflow objects in Alfred
 
+[⤓ Install from the Alfred Gallery](https://alfred.app/workflows/firefingers21/double-question-mark/)
+
 ## Usage
 
 Search for workflow objects via the `??` keyword. Type to filter by Object Type, Category, Hotkey, Keyword, Note, Title, Subtext, Script File, or by Workflow Name.
